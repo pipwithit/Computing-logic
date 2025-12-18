@@ -1,0 +1,114 @@
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+def gt(x,y):
+    if x > y:
+        return "True"
+    else:
+        return "False"
+
+    
+print(gt(2,1))
+True
+print(gt(1,2)
+
+
+
+
+
+
+
+
+
+
+      2
+      
+SyntaxError: '(' was never closed
+print(gt(1,2))
+      
+False
+a = 2
+      
+b = 3
+      
+str(gt(1,2))
+      
+'False'
+print("The statement" a "is greater than" b " is " str(gt(2,3))
+      
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+print("The statement" a "is greater than" b " is " str(gt(2,3))
+      
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+sta = "The statement"
+      
+gre = "is greater than"
+      
+si = " is "
+      
+print(sta a gre b si str(gt(2,3))
+      
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+str(sta) = "The statement
+      
+SyntaxError: unterminated string literal (detected at line 1)
+str(sta) = "The statement "
+      
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+str(sta) == "The statement "
+      
+False
+statement = "The statement "
+      
+print(statement)
+      
+The statement 
+print(statement a)
+      
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+statement, a
+      
+('The statement ', 2)
+print(sta, a, gre, b, si, str(gt(2,3))
+
+
+
+      n
+...       
+SyntaxError: '(' was never closed
+>>> print(sta a gre b si str(gt(2,3)))
+...       
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> print(sta, a, gre, b, si, str(gt(2,3)))
+...       
+The statement 2 is greater than 3  is  False
+>>> def gt(a,b)
+SyntaxError: expected ':'
+>>> print(sta, x, gre, y, si, str(gt(10,6)
+... 
+...                               n
+...                               
+SyntaxError: '(' was never closed
+>>> print(sta, x, gre, y, si, str(gt(10,6))
+...       n
+...       
+SyntaxError: '(' was never closed
+>>> print(sta, x, gre, y, si, str(gt(10,6)))
+...       
+Traceback (most recent call last):
+  File "<pyshell#50>", line 1, in <module>
+    print(sta, x, gre, y, si, str(gt(10,6)))
+NameError: name 'x' is not defined
+>>> x = 6
+...       
+>>> y = 10
+...       
+>>> print(sta, x, gre, y, si, str(gt(x,y)))
+...       
+The statement 6 is greater than 10  is  False
+>>> x = 20
+...       
+>>> y = 5
+...       
+>>> print(sta, x, gre, y, si, str(gt(x,y)))
+...       
+The statement 20 is greater than 5  is  True
